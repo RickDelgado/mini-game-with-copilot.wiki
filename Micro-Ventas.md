@@ -1,5 +1,3 @@
-# Micro Ventas
-
 ## MetodoX
 
 **Autor**: XXXX XXXXXX
