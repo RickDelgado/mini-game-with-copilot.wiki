@@ -1,9 +1,9 @@
 # Micro Ventas
 
 ## MetodoX
-### Autor: XXXX XXXXXX
-### Tiempo de Respuesta: <1s
-### Descripcion: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum. Cras venenatis euismod malesuada.
+**Autor**: XXXX XXXXXX
+**Tiempo de Respuesta**: <1s
+**Descripcion**: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum. Cras venenatis euismod malesuada.
 
 
 <table>
